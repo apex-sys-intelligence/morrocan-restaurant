@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience authentic Moroccan cuisine at our restaurant. Discover traditional tagines, couscous, and pastilla.">
+    <title>Moroccan Delight - Authentic Moroccan Cuisine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mosque"></i>
+                <span>Moroccan Delight</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#featured" class="nav-link">Featured</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-cart">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+
+            <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Authentic Moroccan Flavors</h1>
+            <p class="hero-subtitle">Traditional recipes passed down through generations, crafted with passion</p>
+            <a href="#menu" class="cta-button">Order Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1626287897332-c52cc00b1a2f?w=1200&h=600&fit=crop" alt="Moroccan tagine and dishes" class="hero-image">
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Dishes</h2>
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1585521537862-1f725ac2f0ba?w=400&h=300&fit=crop" alt="Moroccan tagine">
+                        <span class="badge">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Beef Tagine</h3>
+                        <p>Slow-cooked beef with prunes, almonds, and warm spices</p>
+                        <div class="card-footer">
+                            <span class="price">$18.99</span>
+                            <button class="add-btn" aria-label="Add beef tagine to cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1504674900947-ab9a2f6c4e03?w=400&h=300&fit=crop" alt="Moroccan couscous">
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Seven Vegetables Couscous</h3>
+                        <p>Fluffy couscous with seasonal vegetables and chickpeas</p>
+                        <div class="card-footer">
+                            <span class="price">$15.99</span>
+                            <button class="add-btn" aria-label="Add couscous to cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1585307614271-e32814baf7d7?w=400&h=300&fit=crop" alt="Moroccan pastilla">
+                        <span class="badge">Specialty</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Chicken Pastilla</h3>
+                        <p>Crispy phyllo pastry with spiced chicken, almonds, and honey</p>
+                        <div class="card-footer">
+                            <span class="price">$16.99</span>
+                            <button class="add-btn" aria-label="Add pastilla to cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <!-- Menu Filters -->
+            <div class="filter-buttons" role="group" aria-label="Filter menu by category">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tagine">Tagines</button>
+                <button class="filter-btn" data-filter="couscous">Couscous</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically generated -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Moroccan Delight</h2>
+                    <p>Welcome to Moroccan Delight, where we celebrate the rich culinary heritage of Morocco. Our restaurant brings you authentic flavors from the bustling medinas of Marrakech to the serene Blue City of Chefchaouen.</p>
+                    <p>Each dish is prepared using traditional techniques and the finest ingredients, many imported directly from Morocco. Our chefs are trained in the art of Moroccan cooking, ensuring every meal is a journey through North Africa's most beloved flavors.</p>
+                    <p>From the warming spices of tagines to the delicate layers of pastilla, we invite you to experience the magic of Moroccan cuisine.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1609521263047-f8f205293630?w=500&h=400&fit=crop" alt="Moroccan restaurant interior">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <article class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Address</h3>
+                        <p>123 Spice Street<br>San Francisco, CA 94102</p>
+                    </article>
+                    <article class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </article>
+                    <article class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Hours</h3>
+                        <p>Mon-Thu: 11am - 10pm<br>Fri-Sun: 11am - 11pm</p>
+                    </article>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Moroccan Delight</h4>
+                    <p>Experience authentic Moroccan cuisine in the heart of the city.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Moroccan Delight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <button class="modal-close" id="closeCart" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be dynamically added -->
+            </div>
+            <div class="cart-empty" id="cartEmpty">
+                <p>Your cart is empty</p>
+            </div>
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Tax (10%):</span>
+                    <span id="tax">$0.00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay for modal -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
